@@ -1,5 +1,2 @@
 Welcome to the Homework_Solutions wiki!
-I am currently taking the following classes:
-AI for everyone
-New Arduino tutorials
-I will post solutions for these only (at the moment) here.
+Many series are covered here, include the AI for everyone, New Arduino Tutorials, vPython for 3D graphics.
